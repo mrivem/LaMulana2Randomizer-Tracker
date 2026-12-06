@@ -37,6 +37,12 @@ python tools/smoke_game.py                        # lanza el juego real y verifi
   randomizer original; `Tracker/` es lo nuestro. Cambios sobre el original, todos minimos y comentados
   `lm2-tracker:`: `partial` en `Randomiser`, `TrackerBridge.cs` + 2 hooks en el mod (`L2Rando.cs`,
   `Patches/ShopScript.cs`), y csproj SDK-style (compilan con `dotnet build`, rutas en `Directory.Build.props`).
+- **`dotnet build LaMulana2Randomizer.sln -c Release`** compila todo el randomizer: app WPF (net472, reference
+  assemblies por NuGet, sin Developer Pack) + mod + Shared. La app copia el mod propio a `bin/Release/Monomod/`
+  (antes Coookie93 lo copiaba a mano). Equivalencia verificada con AsmDiff contra el release 2.2.4: compilado
+  sin optimizar da 1000/1000 miembros y solo 2 diffs de codegen de `switch` (el release se compilo en Debug).
+- **Windows no distingue mayusculas**: `Tracker/` y un `tracker/` viejo son la misma carpeta. Al cambiar de rama
+  desde el layout viejo quedo `tracker` en disco; se corrige renombrando por un nombre temporal.
 - **El release oficial 2.2.4 se compilo con `DEV`** (trae DevUI: F10 warp, F9 flags, F7 hitbox). El fork
   mantiene `DEV` para quedar equivalente. `AsmDiff` lo verifico: solo difiere el codegen de `switch`.
 - **Coordenadas**: celda = `(k, j)` de la matriz de `FieldRoomSetter` (columna = indice en `ViewProperties`

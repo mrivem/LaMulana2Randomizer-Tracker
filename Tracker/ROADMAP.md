@@ -11,9 +11,10 @@
 
 ## Distribucion publica (plan, 6-dic-2026)
 
-- [ ] **Permisos (bloqueante para publicar)**: el randomizer no tiene licencia (todos los derechos reservados).
-  Pedir a Coookie93 permiso o una licencia; ideal: PR upstream con `TrackerBridge` (1 archivo + 2 hooks),
-  asi el tracker es una app aparte que funciona con el rando oficial y no hay fork que mantener.
+- [x] Fork publico `mrivem/LaMulana2Randomizer` (autor inactivo desde 2023, sin respuesta): historial original
+  intacto, aviso de fork no oficial en el README, credito completo.
+- [x] csproj de la app WPF en formato SDK: toda la solucion compila con `dotnet build`, y el mod con bridge
+  sale en `Monomod/` del build.
 - [ ] Mapas propios: reemplazar las 15 imagenes de origen externo por mapas armados con `capture.py`.
 - [ ] Empaquetado: `LM2Tracker.exe` self-contained single-file (.NET 8 win-x64) + web/data/maps, en una
   carpeta que va junto a `LaMulana2Randomizer/` (detecta las rutas sola).
