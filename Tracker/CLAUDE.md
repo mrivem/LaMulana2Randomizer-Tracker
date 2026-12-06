@@ -13,12 +13,15 @@ Check tracker + mapa en vivo para el randomizer de La-Mulana 2 (Coookie93, v2.2.
 | `web/` | HTML/CSS/JS vanilla, sin build | Servido por `tracker/` en `localhost:5690` |
 | `tools/` | Python (venv en `.venv/`: UnityPy, TypeTreeGeneratorAPI, numpy, pillow) | Extraccion de datos, instalacion, pruebas |
 
-Ruta del juego: `D:\Steam\steamapps\common\La-Mulana 2` (override: `LM2_GAME` / `-p:LaMulana2Path=`).
+Ruta del juego: se detecta sola (carpeta padre del exe, si no las bibliotecas de Steam); override `LM2_GAME` o `--game`.
+Para compilar el mod: `Directory.Build.props` (`-p:LaMulana2Path=`).
 
 ## Comandos
 
 ```bash
-python tools/install_mod.py [--check|--restore]   # mod: build + MonoMod en staging + AsmDiff + instalar
+dotnet build ../LaMulana2Randomizer.sln -c Release # randomizer + mod (deja Monomod/ en ../LaMulana2Randomizer/bin/Release)
+dotnet run --project tracker -- install|uninstall|status   # parchea el juego desde el vanilla, con respaldo
+python tools/package.py                           # zip de release en dist/ (exe autocontenido)
 dotnet run --project tracker -- serve [--open]    # servidor
 dotnet run --project tracker -- selftest          # gate de la logica, correr tras tocar tracker/Logic o la logica del randomizer
 .venv/Scripts/python tools/scenes/extract.py      # escenas -> data/scenes.json (lento, ~3 min)
@@ -58,4 +61,12 @@ python tools/smoke_game.py                        # lanza el juego real y verifi
   Tiendas: revisadas al abrirlas (aviso `shop` del bridge).
 - `data/cache/progress-<hash>.json` es el progreso por seed (gitignored). **Borrarlo tras usar `fake_bridge`.**
 - `data/scenes.json` se regenera, no se versiona.
+- **Instalador** (`tracker/Install/`): parte SIEMPRE del Assembly-CSharp vanilla, reconocido por contenido
+  (tiene `L2Base.L2System` y ningun tipo `LM2RandomiserMod`), buscado en Managed/, Original/, `.backup` y
+  respaldos. Respaldo en `Managed/LM2Tracker-backup/` (`vanilla/` + `previous/` con manifest); `uninstall`
+  deja Managed/ byte a byte como antes (probado con vanilla y con el rando original instalado a mano).
+- **Open Tracker** (`TrackerBridge.OnGUI`): boton en el titulo + F6 (F7/F9/F10 DevUI, F8 vasijas, F11 rando).
+  Si 5690 responde abre el navegador; si no, lanza `Tracker/LM2Tracker.exe serve --open --exit-with <pid>`
+  oculto, con log en `data/tracker.log`, y se cierra solo al cerrar el juego.
+- **Paquete**: el zip se descomprime en la carpeta del juego; `Seed/` va VACIA para no pisar seeds ajenos.
 - Campo 29 aparece en dos escenas (level28 y level31). Se usa la primera; no tiene checks.

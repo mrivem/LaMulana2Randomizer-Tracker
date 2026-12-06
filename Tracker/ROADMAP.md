@@ -16,11 +16,9 @@
 - [x] csproj de la app WPF en formato SDK: toda la solucion compila con `dotnet build`, y el mod con bridge
   sale en `Monomod/` del build.
 - [ ] Mapas propios: reemplazar las 15 imagenes de origen externo por mapas armados con `capture.py`.
-- [ ] Empaquetado: `LM2Tracker.exe` self-contained single-file (.NET 8 win-x64) + web/data/maps, en una
-  carpeta que va junto a `LaMulana2Randomizer/` (detecta las rutas sola).
-- [ ] Instalador en el mismo exe (`--install` / `--uninstall`): port de `install_mod.py` a C#, sin Python.
-- [ ] Boton "Open Tracker" en la pantalla de titulo (OnGUI del mod) + hotkey: abre el navegador si el
-  tracker ya corre; si no, lo lanza con `--open`.
+- [x] Empaquetado: `tools/package.py` -> zip con el randomizer + `Tracker/LM2Tracker.exe` autocontenido (47 MB).
+- [x] Instalador en el mismo exe (`install` / `uninstall` / `status`; doble click = instalar si hace falta + abrir).
+- [x] Boton "Open Tracker" en la pantalla de titulo + F6; el tracker se cierra solo con el juego.
 - [ ] Release en GitHub (zip). Push y publicacion los hace el usuario.
 - [ ] Fase 2: modo vanilla (sin randomizer): seed sintetizado con los items originales + build del mod
   solo-tracker.

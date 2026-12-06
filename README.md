@@ -10,6 +10,12 @@
 >
 > The randomizer code itself is unchanged except for `partial` on `Randomiser` (so the tracker can replay a
 > seed). If the original author wants changes to or the removal of this fork, open an issue and it will be done.
+>
+> **Install (randomizer + tracker):** download the zip from this fork's Releases, extract it into your La-Mulana 2
+> folder (the one with `LaMulana2.exe`), generate a seed with `LaMulana2Randomizer.exe`, and run
+> `LaMulana2Randomizer\Tracker\LM2Tracker.exe` once: it patches the game (keeping a backup) and opens the tracker.
+> In game, click **Open Tracker** on the title screen or press **F6**. To uninstall:
+> `LM2Tracker.exe uninstall`. The manual steps below are no longer needed.
 
 # La Mulana 2 Randomizer
 Before playing a run it is best to head over to https://github.com/Coookie93/LaMulana2Randomizer/wiki for more information about the randomizer.

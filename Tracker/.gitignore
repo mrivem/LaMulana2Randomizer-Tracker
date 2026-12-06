@@ -8,3 +8,5 @@ __pycache__/
 /.venv/
 /data/scenes.json
 /maps/captures/
+/dist/
+/data/tracker.log
