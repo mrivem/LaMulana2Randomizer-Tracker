@@ -433,6 +433,7 @@ function cellAt(e) {
 
 function openCellMenu(e) {
   const m = S.maps.get(currentMapField());
+  if (!S.server?.capture) return; // sin el capturador de desarrollo no hay que retomar
   if (!m || !(m.file.startsWith("captured/") || m.file.startsWith("generated/"))) return; // solo mapas armados
   const cell = cellAt(e);
   if (!cell) return;

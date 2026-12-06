@@ -41,10 +41,14 @@ namespace LM2Tracker.Server
             Formatting = Formatting.Indented,
         };
 
+        private readonly bool captureEnabled;
+
         public Session(string randomizerDir, string dataDir, string cacheDir)
         {
             this.randomizerDir = randomizerDir;
             this.cacheDir = cacheDir;
+            // las capturas crudas solo existen con el capturador de desarrollo (tools/maps/capture.py)
+            captureEnabled = Directory.Exists(Path.Combine(dataDir, "..", "maps", "captures"));
             data = new StaticData(dataDir);
             Directory.CreateDirectory(cacheDir);
             Reload();
@@ -65,14 +69,14 @@ namespace LM2Tracker.Server
                         ? JsonConvert.DeserializeObject<Progress>(File.ReadAllText(ProgressPath), Json) ?? new Progress()
                         : new Progress();
                     loadError = null;
-                    Console.WriteLine($"seed {engine.Seed.Hash}: {engine.Checks.Count} checks, inicio en {engine.R.StartingArea.Name}" +
-                                      (warnings.Count > 0 ? $", {warnings.Count} avisos del replay" : ""));
+                    Console.WriteLine($"seed {engine.Seed.Hash}: {engine.Checks.Count} checks, starts in {engine.R.StartingArea.Name}" +
+                                      (warnings.Count > 0 ? $", {warnings.Count} replay warnings" : ""));
                 }
                 catch (Exception ex)
                 {
                     engine = null;
                     loadError = ex.Message;
-                    Console.Error.WriteLine("no se pudo cargar el seed: " + ex);
+                    Console.Error.WriteLine("could not load the seed: " + ex);
                 }
             }
         }
@@ -241,6 +245,7 @@ namespace LM2Tracker.Server
                     ["t"] = "state",
                     ["game"] = new JObject { ["connected"] = GameConnected, ["inGame"] = InGame },
                     ["pos"] = Pos,
+                    ["capture"] = captureEnabled,
                 };
                 if (engine == null)
                 {

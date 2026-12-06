@@ -24,7 +24,7 @@ namespace LM2Tracker.Server
     {
         public const int Port = 5690;
 
-        public static async Task<int> Run(string repoDir, string randomizerDir, bool openBrowser = false)
+        public static async Task<int> Run(string repoDir, string randomizerDir, bool openBrowser = false, int exitWithPid = 0)
         {
             var session = new Session(randomizerDir, Path.Combine(repoDir, "data"), Path.Combine(repoDir, "data", "cache"));
             var link = new GameLink();
@@ -105,13 +105,42 @@ namespace LM2Tracker.Server
             _ = link.Run(cts.Token);
             _ = session.WatchSeed(cts.Token);
             await app.StartAsync();
-            Console.WriteLine($"tracker en http://localhost:{Port}  (juego: 127.0.0.1:{GameLink.Port})  Ctrl+C para cerrar");
+            Console.WriteLine($"LM2 Tracker running at http://localhost:{Port}  (game bridge: 127.0.0.1:{GameLink.Port}). Close this window to stop it.");
             if (openBrowser)
-                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo($"http://localhost:{Port}") { UseShellExecute = true });
+                OpenBrowser();
+            if (exitWithPid > 0)
+            {
+                // lanzado por el boton "Open Tracker" del juego: se cierra solo cuando el juego se cierra
+                _ = Task.Run(async () =>
+                {
+                    try
+                    {
+                        using var game = System.Diagnostics.Process.GetProcessById(exitWithPid);
+                        await game.WaitForExitAsync();
+                    }
+                    catch (ArgumentException) { /* el proceso ya no existe */ }
+                    Console.WriteLine("game closed, stopping the tracker");
+                    app.Lifetime.StopApplication();
+                });
+            }
             await Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.WaitForShutdownAsync(app);
 
             cts.Cancel();
             return 0;
+        }
+
+        public static void OpenBrowser() =>
+            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo($"http://localhost:{Port}/") { UseShellExecute = true });
+
+        /// <summary>Hay algo escuchando en el puerto del tracker (otra instancia ya corriendo).</summary>
+        public static bool AlreadyRunning()
+        {
+            try
+            {
+                using var c = new System.Net.Sockets.TcpClient();
+                return c.ConnectAsync("127.0.0.1", Port).Wait(300) && c.Connected;
+            }
+            catch (Exception) { return false; }
         }
 
         /// <summary>WebSocket con cola de salida propia: un cliente lento no frena a los demas.</summary>
