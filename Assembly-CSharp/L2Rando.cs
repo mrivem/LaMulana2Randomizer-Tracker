@@ -247,6 +247,8 @@ namespace LM2RandomiserMod
             this.talkDataBase = talkDataBase;
             sys = system;
             gameObject.AddComponent<ItemTracker>();
+            // lm2-tracker: canal extendido (posicion, items, tiendas) en 127.0.0.1:56790
+            gameObject.AddComponent<TrackerBridge>().Initialise(sys);
 #if DEV
             DevUI devUI = gameObject.AddComponent<DevUI>();
             devUI.Initialise(sys);

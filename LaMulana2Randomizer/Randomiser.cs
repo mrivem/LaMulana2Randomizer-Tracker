@@ -6,7 +6,7 @@ using LaMulana2RandomizerShared;
 
 namespace LaMulana2Randomizer
 {
-    public class Randomiser
+    public partial class Randomiser
     {
         private readonly Random random;
         private readonly Dictionary<AreaID, Area> areas;

@@ -1,171 +1,40 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Mod del randomizer + TrackerBridge (canal del tracker en 127.0.0.1:56790).
+    Compila contra el runtime Mono de Unity que trae el juego (NoStdLib + su mscorlib),
+    y contra el Assembly-CSharp ORIGINAL (vanilla) que MonoMod despues parchea.
+    Salida: Assembly-CSharp.mm.dll (el nombre lo exige MonoMod).
+  -->
   <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{34400CB6-0827-46B4-801D-CA281FFACD2E}</ProjectGuid>
-    <OutputType>Library</OutputType>
-    <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>LM2RandomiserMod</RootNamespace>
+    <TargetFramework>net35</TargetFramework>
     <AssemblyName>Assembly-CSharp.mm</AssemblyName>
-    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
-    <FileAlignment>512</FileAlignment>
-    <Deterministic>true</Deterministic>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>full</DebugType>
-    <Optimize>false</Optimize>
-    <OutputPath>bin\Debug\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <DebugType>pdbonly</DebugType>
-    <Optimize>true</Optimize>
-    <OutputPath>bin\Release\</OutputPath>
-    <DefineConstants>TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|AnyCPU'">
-    <OutputPath>bin\Dev\</OutputPath>
-    <DefineConstants>TRACE;TRACE, DEV</DefineConstants>
-    <Optimize>true</Optimize>
-    <DebugType>pdbonly</DebugType>
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <ErrorReport>prompt</ErrorReport>
-    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
-  </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == '1.0|AnyCPU'">
-    <OutputPath>bin\1.0\</OutputPath>
-    <DefineConstants>TRACE;DEV</DefineConstants>
-    <Optimize>true</Optimize>
-    <DebugType>pdbonly</DebugType>
-    <PlatformTarget>AnyCPU</PlatformTarget>
+    <RootNamespace>LM2RandomiserMod</RootNamespace>
     <LangVersion>7.3</LangVersion>
-    <ErrorReport>prompt</ErrorReport>
-    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <NoStdLib>true</NoStdLib>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- El release oficial 2.2.4 se compilo con DEV (config "1.0" del csproj upstream):
+         trae DevUI (F10 warp, F9 flags, F7 hitbox) y el overlay de vasijas. Se mantiene igual. -->
+    <DefineConstants>$(DefineConstants);DEV</DefineConstants>
+    <NoWarn>$(NoWarn);CS0626;CS0649;CS0169;CS0414;CS0108;CS0114;CS0162;CS0168;CS0219</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\Original\Assembly-CSharp.dll</HintPath>
-    </Reference>
-    <Reference Include="Assembly-CSharp-firstpass">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
-    </Reference>
-    <Reference Include="Mono.Cecil, Version=0.10.0.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\LaMulana2Randomizer\Monomod\Mono.Cecil.dll</HintPath>
-    </Reference>
-    <Reference Include="Mono.Cecil.Mdb">
-      <HintPath>..\LaMulana2Randomizer\Monomod\Mono.Cecil.Mdb.dll</HintPath>
-    </Reference>
-    <Reference Include="Mono.Cecil.Pdb">
-      <HintPath>..\LaMulana2Randomizer\Monomod\Mono.Cecil.Pdb.dll</HintPath>
-    </Reference>
-    <Reference Include="Mono.Cecil.Rocks">
-      <HintPath>..\LaMulana2Randomizer\Monomod\Mono.Cecil.Rocks.dll</HintPath>
-    </Reference>
-    <Reference Include="MonoMod">
-      <HintPath>..\LaMulana2Randomizer\Monomod\MonoMod.exe</HintPath>
-    </Reference>
-    <Reference Include="MonoMod.Utils">
-      <HintPath>..\LaMulana2Randomizer\Monomod\MonoMod.Utils.dll</HintPath>
-    </Reference>
-    <Reference Include="System" />
-    <Reference Include="System.Core" />
-    <Reference Include="System.Xml.Linq" />
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="System.Data" />
-    <Reference Include="System.Xml" />
-    <Reference Include="TextMeshPro">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\TextMeshPro.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.AudioModule">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.CoreModule">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.ImageConversionModule">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.IMGUIModule">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.UI.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.UIElementsModule, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.UIElementsModule.dll</HintPath>
-    </Reference>
-    <Reference Include="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>$(LAMULANA2PATH)\LaMulana2_Data\Managed\UnityEngine.UIModule.dll</HintPath>
-    </Reference>
+    <ProjectReference Include="../LM2RandomiserShared/LaMulana2RandomizerShared.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="ExitDB.cs" />
-    <Compile Include="DevUI.cs" />
-    <Compile Include="FakeItem.cs" />
-    <Compile Include="HotSpring.cs" />
-    <Compile Include="ItemDB.cs" />
-    <Compile Include="ItemTracker.cs" />
-    <Compile Include="L2Rando.cs" />
-    <Compile Include="Patches\CostumeScript.cs" />
-    <Compile Include="Patches\SeihaiMenu.cs" />
-    <Compile Include="Patches\TrapFloor.cs" />
-    <Compile Include="Patches\L2SystemCore.cs" />
-    <Compile Include="Patches\EventItemScript.cs" />
-    <Compile Include="Patches\HolyTabretScript.cs" />
-    <Compile Include="Patches\ItemDialog.cs" />
-    <Compile Include="Patches\ItemPotScript.cs" />
-    <Compile Include="Patches\L2FlagSystem.cs" />
-    <Compile Include="Patches\L2System.cs" />
-    <Compile Include="Patches\MenuSystem.cs" />
-    <Compile Include="Patches\SnapMenu.cs" />
-    <Compile Include="Patches\Status.cs" />
-    <Compile Include="Patches\TreasureBoxScript.cs" />
-    <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Patches\ShopScript.cs" />
-    <Compile Include="StartDB.cs" />
+    <Reference Include="mscorlib"><HintPath>$(LM2Managed)\mscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System"><HintPath>$(LM2Managed)\System.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Core"><HintPath>$(LM2Managed)\System.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(LM2Managed)\Original\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp-firstpass"><HintPath>$(LM2Managed)\Assembly-CSharp-firstpass.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="MonoMod"><HintPath>$(LM2Managed)\MonoMod.exe</HintPath><Private>false</Private></Reference>
+    <Reference Include="MonoMod.Utils"><HintPath>$(LM2Managed)\MonoMod.Utils.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Mono.Cecil"><HintPath>$(LM2Managed)\Mono.Cecil.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="TextMeshPro"><HintPath>$(LM2Managed)\TextMeshPro.dll</HintPath><Private>false</Private></Reference>
+    <!-- Todos los modulos de Unity: los tipos estan repartidos (CanvasGroup vive en UIModule, etc.) -->
+    <Reference Include="$(LM2Managed)\UnityEngine*.dll" Private="false" />
   </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\LM2RandomiserShared\LaMulana2RandomizerShared.csproj">
-      <Project>{9f97eb8e-6dce-4f97-a1a6-5d0f354f581b}</Project>
-      <Name>LaMulana2RandomizerShared</Name>
-    </ProjectReference>
-  </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <PropertyGroup>
-    <PreBuildEvent>
-    </PreBuildEvent>
-  </PropertyGroup>
-  <PropertyGroup>
-    <PostBuildEvent>xcopy /f /y "$(TargetPath)" "$(SolutionDir)LaMulana2Randomizer\Monomod"</PostBuildEvent>
-  </PropertyGroup>
 </Project>

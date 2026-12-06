@@ -1,0 +1,7 @@
+<Project>
+  <!-- Ruta del juego. Override: dotnet build -p:LaMulana2Path=... -->
+  <PropertyGroup>
+    <LaMulana2Path Condition="'$(LaMulana2Path)' == ''">D:\Steam\steamapps\common\La-Mulana 2</LaMulana2Path>
+    <LM2Managed>$(LaMulana2Path)\LaMulana2_Data\Managed</LM2Managed>
+  </PropertyGroup>
+</Project>

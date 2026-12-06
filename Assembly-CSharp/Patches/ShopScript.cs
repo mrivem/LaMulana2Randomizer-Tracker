@@ -47,6 +47,9 @@ namespace LM2RandomiserMod.Patches
             {
                 return false;
             }
+            // lm2-tracker: el primer item de la lista = la tienda se acaba de abrir
+            if (item_copunter == 0)
+                TrackerBridge.NotifyShopOpened();
             true_name[item_copunter] = name;
             if (sys.isAnkJewel(name))
             {
