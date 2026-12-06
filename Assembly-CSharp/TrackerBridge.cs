@@ -1,11 +1,14 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
 using System.Net;
 using System.Net.Sockets;
 using System.Text;
 using L2Base;
 using LaMulana2RandomizerShared;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace LM2RandomiserMod
 {
@@ -37,6 +40,13 @@ namespace LM2RandomiserMod
         private readonly List<TcpClient> clients = new List<TcpClient>();
         private readonly Queue<TcpClient> pendingHello = new Queue<TcpClient>();
         private readonly List<KeyValuePair<ItemID, ItemInfo>> watched = new List<KeyValuePair<ItemID, ItemInfo>>();
+
+        // "Open Tracker": boton en la pantalla de titulo + F6 en cualquier momento
+        public const int TrackerWebPort = 5690;
+        private const KeyCode OpenKey = KeyCode.F6; // F7/F9/F10 DevUI, F8 vasijas, F11 overlay del rando
+        private string trackerStatus;
+        private float trackerStatusUntil, launchedAt = -100f;
+        private GUIStyle statusStyle;
 
         private float nextPos, nextItems;
         private string lastPos, lastItems;
@@ -78,6 +88,9 @@ namespace LM2RandomiserMod
 
         public void Update()
         {
+            if (Input.GetKeyDown(OpenKey))
+                OpenTracker();
+
             // clientes nuevos: se integran en el hilo principal y reciben el estado completo
             lock (pendingHello)
             {
@@ -117,6 +130,87 @@ namespace LM2RandomiserMod
         }
 
         /// <summary>Lo llama patched_ShopScript.itemCallBack al armar la lista de una tienda.</summary>
+        public void OnGUI()
+        {
+            bool onTitle = SceneManager.GetActiveScene().name == "title";
+            if (onTitle && GUI.Button(new Rect(8, 72, 190, 26), "Open Tracker  [F6]"))
+                OpenTracker();
+            if (trackerStatus != null && Time.unscaledTime < trackerStatusUntil)
+            {
+                if (statusStyle == null)
+                {
+                    statusStyle = new GUIStyle(GUI.skin.label);
+                    statusStyle.normal.textColor = Color.white;
+                    statusStyle.fontStyle = FontStyle.Bold;
+                }
+                GUI.Label(new Rect(8, onTitle ? 100 : 8, 900, 24), trackerStatus, statusStyle);
+            }
+        }
+
+        private void ShowStatus(string text)
+        {
+            trackerStatus = text;
+            trackerStatusUntil = Time.unscaledTime + 6f;
+        }
+
+        /// <summary>
+        /// Si el tracker ya corre, abre el navegador; si no, lo lanza oculto (se cierra solo al cerrar el
+        /// juego, por --exit-with) y el propio tracker abre el navegador cuando esta listo.
+        /// </summary>
+        private void OpenTracker()
+        {
+            try
+            {
+                if (TrackerRunning())
+                {
+                    Application.OpenURL("http://localhost:" + TrackerWebPort + "/");
+                    ShowStatus("Tracker opened in your browser.");
+                    return;
+                }
+                if (Time.unscaledTime - launchedAt < 20f)
+                {
+                    ShowStatus("The tracker is starting, your browser will open in a moment...");
+                    return;
+                }
+                string game = Path.GetDirectoryName(Application.dataPath);
+                string exe = Path.Combine(Path.Combine(Path.Combine(game, "LaMulana2Randomizer"), "Tracker"), "LM2Tracker.exe");
+                if (!File.Exists(exe))
+                {
+                    ShowStatus("Tracker not found: " + exe);
+                    return;
+                }
+                ProcessStartInfo psi = new ProcessStartInfo(exe, "serve --open --exit-with " + Process.GetCurrentProcess().Id);
+                psi.WorkingDirectory = Path.GetDirectoryName(exe);
+                psi.UseShellExecute = false;
+                psi.CreateNoWindow = true;
+                Process.Start(psi);
+                launchedAt = Time.unscaledTime;
+                ShowStatus("Starting the tracker, your browser will open in a moment...");
+            }
+            catch (Exception e)
+            {
+                ShowStatus("Could not open the tracker: " + e.Message);
+            }
+        }
+
+        private static bool TrackerRunning()
+        {
+            try
+            {
+                using (TcpClient c = new TcpClient())
+                {
+                    IAsyncResult ar = c.BeginConnect(IPAddress.Loopback, TrackerWebPort, null, null);
+                    bool ok = ar.AsyncWaitHandle.WaitOne(300) && c.Connected;
+                    if (ok) c.EndConnect(ar);
+                    return ok;
+                }
+            }
+            catch (Exception)
+            {
+                return false;
+            }
+        }
+
         public static void NotifyShopOpened()
         {
             if (instance == null || instance.clients.Count == 0)
