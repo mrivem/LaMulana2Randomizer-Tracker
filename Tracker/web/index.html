@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LM2 Check Tracker</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1l7 7-7 7-7-7z' fill='%23e2b857'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="glyph" aria-hidden="true">&#9670;</span>
+    <h1>LM2 Check Tracker</h1>
+  </div>
+  <div class="conn" id="conn" role="status" aria-live="polite">
+    <span class="led"></span><span class="txt">Connecting to the tracker...</span>
+  </div>
+  <dl class="stats" id="stats"></dl>
+  <div class="filters">
+    <button type="button" id="menuBtn" class="ghost" aria-expanded="false" aria-controls="menu">Options</button>
+    <div class="menu" id="menu" hidden>
+      <p class="seedinfo" id="seedinfo"></p>
+      <button type="button" id="resetBtn" class="danger">Reset progress for this seed</button>
+      <div class="confirm" id="resetConfirm" hidden>
+        <span>Clears manual marks, opened shops and progressive items. The game reports again whatever you have.</span>
+        <button type="button" id="resetYes" class="danger">Yes, reset</button>
+        <button type="button" id="resetNo" class="ghost">Cancel</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-tabs" aria-label="View">
+  <button type="button" data-view="list" class="on">List</button>
+  <button type="button" data-view="map">Map</button>
+</nav>
+
+<main class="layout" id="layout" data-view="list">
+  <div class="listPane">
+    <div class="listBar" role="group" aria-label="List filters">
+      <label><input type="checkbox" id="hideBlocked"> Hide blocked</label>
+      <label><input type="checkbox" id="hideCompleted"> Hide completed</label>
+    </div>
+    <section class="list" id="list" aria-label="Checks by area"></section>
+  </div>
+
+  <section class="mapPane" aria-label="Live map">
+    <div class="mapBar">
+      <div class="zoneTabs" id="zoneTabs" role="tablist" aria-label="Areas"></div>
+      <div class="mapTools">
+        <button type="button" id="follow" class="ghost on" aria-pressed="true" title="The map follows the player">Follow player</button>
+        <button type="button" id="zoomOut" class="ghost" aria-label="Zoom out">&minus;</button>
+        <button type="button" id="zoomIn" class="ghost" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+    <div class="mapTitle"><h2 id="mapTitle"></h2><span id="mapNote" class="note"></span></div>
+    <div class="mapScroll" id="mapScroll">
+      <div class="mapStage" id="mapStage">
+        <img id="mapImg" alt="">
+        <div class="dots" id="dots"></div>
+        <div class="player" id="player" hidden><span></span></div>
+      </div>
+    </div>
+    <ul class="legend" aria-label="Legend">
+      <li><i class="d checked"></i>Checked</li>
+      <li><i class="d reachable"></i>Reachable</li>
+      <li><i class="d seen"></i>Seen, not bought</li>
+      <li><i class="d blocked"></i>Blocked</li>
+      <li><i class="pl"></i>Player</li>
+    </ul>
+    <div class="tip" id="tip" role="tooltip" hidden></div>
+    <div class="cellMenu" id="cellMenu" role="menu" hidden>
+      <button type="button" id="retakeBtn" role="menuitem">Retake screenshot</button>
+      <p class="note" id="cellMenuNote" hidden></p>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

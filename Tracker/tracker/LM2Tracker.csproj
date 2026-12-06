@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!--
+    Servicio del tracker: reconstruye el mundo del seed con la logica del randomizer (compilada
+    desde la raiz del repo, sin copias), escucha al mod en 127.0.0.1:56790 y sirve la UI web.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>LM2Tracker</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <NoWarn>$(NoWarn);CS0168;CS0219;CS0414;CS0649;CS8632;SYSLIB0051</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- logica del randomizer, tal cual el original (unico cambio: partial en Randomiser) -->
+    <Compile Include="../../LaMulana2Randomizer/Area.cs" Link="Upstream/Area.cs" />
+    <Compile Include="../../LaMulana2Randomizer/Exit.cs" Link="Upstream/Exit.cs" />
+    <Compile Include="../../LaMulana2Randomizer/Location.cs" Link="Upstream/Location.cs" />
+    <Compile Include="../../LaMulana2Randomizer/Item.cs" Link="Upstream/Item.cs" />
+    <Compile Include="../../LaMulana2Randomizer/ItemPool.cs" Link="Upstream/ItemPool.cs" />
+    <Compile Include="../../LaMulana2Randomizer/PlayerState.cs" Link="Upstream/PlayerState.cs" />
+    <Compile Include="../../LaMulana2Randomizer/Randomiser.cs" Link="Upstream/Randomiser.cs" />
+    <Compile Include="../../LaMulana2Randomizer/RandomiserException.cs" Link="Upstream/RandomiserException.cs" />
+    <Compile Include="../../LaMulana2Randomizer/Settings.cs" Link="Upstream/Settings.cs" />
+    <Compile Include="../../LaMulana2Randomizer/SpoilerLog.cs" Link="Upstream/SpoilerLog.cs" />
+    <Compile Include="../../LaMulana2Randomizer/BindableBase.cs" Link="Upstream/BindableBase.cs" />
+    <Compile Include="../../LaMulana2Randomizer/LogicParsing/*.cs" Link="Upstream/LogicParsing/%(Filename)%(Extension)" />
+    <Compile Include="../../LaMulana2Randomizer/Extensions/*.cs" Link="Upstream/Extensions/%(Filename)%(Extension)" />
+    <Compile Include="../../LaMulana2Randomizer/Utils/Shuffle.cs" Link="Upstream/Utils/Shuffle.cs" />
+    <Compile Include="../../LaMulana2Randomizer/Utils/FileUtils.cs" Link="Upstream/Utils/FileUtils.cs" />
+    <!-- tabla de items del mod: que flag marca cada ItemID (para saber que reporta el bridge) -->
+    <Compile Include="../../Assembly-CSharp/ItemDB.cs" Link="Shared/ItemDB.cs" />
+    <!-- enums compartidos con el mod -->
+    <Compile Include="../../LM2RandomiserShared/*.cs" Link="Shared/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

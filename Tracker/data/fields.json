@@ -1,0 +1,4168 @@
+[
+ {
+  "field": 0,
+  "level": 2,
+  "sheet": "field00",
+  "name": "Roots of Yggdrasil",
+  "order": 2,
+  "rows": 6,
+  "cols": 7,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room2",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 5,
+    "j": 0,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 0,
+    "room": "Room4",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 1,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room5",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room6",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room8",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room8",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room9",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room10",
+    "flags": [
+     "Lamp"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room11",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 5,
+    "room": "Room11",
+    "flags": [
+     "Talk"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 1,
+  "level": 3,
+  "sheet": "field01",
+  "name": "Village of Departure",
+  "order": 0,
+  "rows": 5,
+  "cols": 7,
+  "cells": [
+   {
+    "k": 5,
+    "j": 0,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 0,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 1,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 1,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room0",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 2,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room1",
+    "flags": [
+     "Shop",
+     "Spa"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room2",
+    "flags": [
+     "HolyTablet",
+     "Talk"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room2",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 4,
+    "room": "Room3",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 2,
+  "level": 4,
+  "sheet": "field02",
+  "name": "Annwfn",
+  "order": 4,
+  "rows": 5,
+  "cols": 7,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "room": "Room5",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room1",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 1,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room2",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room6",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room7",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 3,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 3,
+    "room": "Room10",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 4,
+    "room": "Room12",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 3,
+  "level": 5,
+  "sheet": "field03",
+  "name": "Immortal Battlefield",
+  "order": 5,
+  "rows": 7,
+  "cols": 9,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "room": "Room1",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 5,
+    "j": 0,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 0,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room2",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 1,
+    "room": "Room3",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 6,
+    "j": 1,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 7,
+    "j": 1,
+    "room": "Room5",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room6",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room6",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 6,
+    "j": 2,
+    "room": "Room4",
+    "flags": [
+     "HolyTablet",
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room8",
+    "flags": [
+     "Lamp"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room7",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 3,
+    "room": "Room7",
+    "flags": [
+     "Lamp"
+    ]
+   },
+   {
+    "k": 6,
+    "j": 3,
+    "room": "Room11",
+    "flags": [
+     "Spa"
+    ]
+   },
+   {
+    "k": 7,
+    "j": 3,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 4,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 4,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 7,
+    "j": 4,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room13",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room14",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room15",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room16",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 5,
+    "room": "Room16",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 5,
+    "j": 5,
+    "room": "Room16",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 5,
+    "room": "Room17",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 7,
+    "j": 5,
+    "room": "Room17",
+    "flags": []
+   },
+   {
+    "k": 8,
+    "j": 5,
+    "room": "Room17",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 6,
+    "room": "Room14",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room18",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room18",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 6,
+    "room": "Room19",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 6,
+    "room": "Room20",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 6,
+    "room": "Room20",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 7,
+    "j": 6,
+    "room": "Room21",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 4,
+  "level": 6,
+  "sheet": "field04",
+  "name": "Icefire Treetop",
+  "order": 6,
+  "rows": 6,
+  "cols": 7,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "room": "Room9",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 5,
+    "j": 0,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 0,
+    "room": "Room10",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room1",
+    "flags": [
+     "Lamp"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room9",
+    "flags": [
+     "Spa"
+    ]
+   },
+   {
+    "k": 5,
+    "j": 1,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 1,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room1",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room4",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room14",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room13",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 6,
+    "j": 2,
+    "room": "Room14",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room4",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 3,
+    "room": "Room13",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room8",
+    "flags": [
+     "SoulGate"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 5,
+  "level": 7,
+  "sheet": "field05",
+  "name": "Divine Fortress",
+  "order": 7,
+  "rows": 5,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room9",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room5",
+    "flags": [
+     "Gate",
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room3",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room1",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room2",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room4",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room0",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room1",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 6,
+  "level": 8,
+  "sheet": "field06",
+  "name": "Shrine of the Frost Giants",
+  "order": 8,
+  "rows": 7,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room14",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "room": "Room14",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room13",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room10",
+    "flags": [
+     "Gate",
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room7",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room5",
+    "flags": [
+     "SoulGate",
+     "Talk"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room9",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room3",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room4",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 6,
+    "room": "Room1",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 7,
+  "level": 9,
+  "sheet": "field07",
+  "name": "Gate of the Dead",
+  "order": 9,
+  "rows": 7,
+  "cols": 6,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room3",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room3",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room1",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room0",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room5",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room5",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 5,
+    "j": 3,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room2",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room10",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 5,
+    "j": 4,
+    "room": "Room10",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room8",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room6",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 8,
+  "level": 10,
+  "sheet": "field08",
+  "name": "Takamagahara Shrine",
+  "order": 10,
+  "rows": 7,
+  "cols": 6,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room9",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "SoulGate",
+     "Talk"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room1",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room1",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room4",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room6",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 5,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room8",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room8",
+    "flags": [
+     "Talk"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 9,
+  "level": 11,
+  "sheet": "field09",
+  "name": "Heaven's Labyrinth",
+  "order": 11,
+  "rows": 5,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room14",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room14",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room14",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room13",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room8",
+    "flags": [
+     "Shop",
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room7",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room1",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room0",
+    "flags": [
+     "SoulGate"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 10,
+  "level": 12,
+  "sheet": "field10",
+  "name": "Valhalla",
+  "order": 12,
+  "rows": 5,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room7",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room1",
+    "flags": [
+     "BloodGate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room8",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room1",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room1",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room4",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room2",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room5",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room3",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 11,
+  "level": 13,
+  "sheet": "field11",
+  "name": "Dark Star Lord's Mausoleum",
+  "order": 13,
+  "rows": 8,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room11",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room11",
+    "flags": [
+     "BloodGate",
+     "Shop"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room8",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room7",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room7",
+    "flags": [
+     "Lamp"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room5",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room5",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room4",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room4",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 6,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room1",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 12,
+  "level": 14,
+  "sheet": "field12",
+  "name": "Ancient Chaos",
+  "order": 14,
+  "rows": 7,
+  "cols": 4,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room10",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room10",
+    "flags": [
+     "BloodGate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room3",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room3",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room5",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room7",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room1",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room0",
+    "flags": [
+     "Spa"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 13,
+  "level": 15,
+  "sheet": "field13",
+  "name": "Hall of Malice",
+  "order": 15,
+  "rows": 5,
+  "cols": 7,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room0",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room1",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room4",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room5",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 3,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 3,
+    "room": "Room9",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room11",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 4,
+    "room": "Room8",
+    "flags": [
+     "BloodGate"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 14,
+  "level": 16,
+  "sheet": "field14",
+  "name": "Eternal Prison Gloom",
+  "order": 16,
+  "rows": 7,
+  "cols": 7,
+  "cells": [
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room1",
+    "flags": [
+     "SoulGate"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 1,
+    "room": "Room2",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 2,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room3",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room7",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room6",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room10",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room10",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 15,
+  "level": 17,
+  "sheet": "field15",
+  "name": "Eternal Prison Doom",
+  "order": 17,
+  "rows": 7,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room3",
+    "flags": [
+     "HolyTablet"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room5",
+    "flags": [
+     "BloodGate"
+    ]
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room6",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room8",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room9",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 16,
+  "level": 18,
+  "sheet": "",
+  "name": "Frost Giants: Tezcatlipoca",
+  "order": 25,
+  "rows": 2,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room1",
+    "flags": [
+     "BloodGate"
+    ]
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room2",
+    "flags": [
+     "Gate"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 17,
+  "level": 19,
+  "sheet": "fieldL00",
+  "name": "Gate of Guidance",
+  "order": 1,
+  "rows": 6,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room2",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room3",
+    "flags": [
+     "Shop"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room4",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 18,
+  "level": 20,
+  "sheet": "fieldL02",
+  "name": "Mausoleum of Giants",
+  "order": 3,
+  "rows": 5,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room4",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 19,
+  "level": 21,
+  "sheet": "fieldL04",
+  "name": "Area 19 (fieldL04)",
+  "order": 119,
+  "rows": 6,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 20,
+  "level": 22,
+  "sheet": "fieldL05",
+  "name": "Inferno Cavern",
+  "order": 18,
+  "rows": 1,
+  "cols": 2,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 21,
+  "level": 23,
+  "sheet": "fieldL08",
+  "name": "Endless Corridor",
+  "order": 19,
+  "rows": 1,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Talk"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 22,
+  "level": 24,
+  "sheet": "fieldL11",
+  "name": "Gate of Illusion",
+  "order": 20,
+  "rows": 1,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Gate",
+     "Talk"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 23,
+  "level": 25,
+  "sheet": "",
+  "name": "Cavern",
+  "order": 21,
+  "rows": 1,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 24,
+  "level": 26,
+  "sheet": "",
+  "name": "Altar",
+  "order": 22,
+  "rows": 1,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 25,
+  "level": 27,
+  "sheet": "",
+  "name": "Cliff",
+  "order": 23,
+  "rows": 1,
+  "cols": 1,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 27,
+  "level": 29,
+  "sheet": "",
+  "name": "Nibiru",
+  "order": 24,
+  "rows": 3,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room0",
+    "flags": [
+     "Gate"
+    ]
+   }
+  ]
+ },
+ {
+  "field": 28,
+  "level": 30,
+  "sheet": "",
+  "name": "Area 28 (level30)",
+  "order": 128,
+  "rows": 9,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room1",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room2",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room3",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room4",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room5",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room8",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room7",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room10",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 5,
+    "room": "Room6",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 6,
+    "room": "Room9",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 6,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room12",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 6,
+    "room": "Room14",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 7,
+    "room": "Room13",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 7,
+    "room": "Room14",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 8,
+    "room": "Room16",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 8,
+    "room": "Room15",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 8,
+    "room": "Room15",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 29,
+  "level": 28,
+  "sheet": "",
+  "name": "Area 29 (level28)",
+  "order": 129,
+  "rows": 10,
+  "cols": 5,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 30,
+  "level": 33,
+  "sheet": "fieldEx1",
+  "name": "Area 30 (fieldEx1)",
+  "order": 130,
+  "rows": 11,
+  "cols": 7,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 2,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 3,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 4,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 5,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 6,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 7,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 8,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 9,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 0,
+    "j": 10,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 10,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 10,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 3,
+    "j": 10,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 4,
+    "j": 10,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 5,
+    "j": 10,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 6,
+    "j": 10,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 33,
+  "level": 34,
+  "sheet": "",
+  "name": "Area 33 (level34)",
+  "order": 133,
+  "rows": 2,
+  "cols": 3,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 1,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   },
+   {
+    "k": 2,
+    "j": 1,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "field": 45,
+  "level": 50,
+  "sheet": "fieldTimeout",
+  "name": "Area 45 (fieldTimeout)",
+  "order": 145,
+  "rows": 1,
+  "cols": 1,
+  "cells": [
+   {
+    "k": 0,
+    "j": 0,
+    "room": "Room0",
+    "flags": []
+   }
+  ]
+ }
+]

@@ -1,3 +1,16 @@
+> **Unofficial fork.** This is a fork of [Coookie93/LaMulana2Randomizer](https://github.com/Coookie93/LaMulana2Randomizer)
+> (v2.2.4), which has been inactive since 2023. All credit for the randomizer goes to Coookie93; the original
+> history is kept intact. This fork adds a **live check tracker** (see [`Tracker/`](Tracker/)):
+>
+> - the mod gains a `TrackerBridge` (127.0.0.1:56790) that reports position, items and opened shops,
+>   alongside the original item tracker channel (56789), which keeps working;
+> - a local web app lists every check by area with its map cell, colour-coded as checked / reachable /
+>   blocked using the randomizer's own logic, shows a live map with your position, and explains what is
+>   missing to unlock each blocked check.
+>
+> The randomizer code itself is unchanged except for `partial` on `Randomiser` (so the tracker can replay a
+> seed). If the original author wants changes to or the removal of this fork, open an issue and it will be done.
+
 # La Mulana 2 Randomizer
 Before playing a run it is best to head over to https://github.com/Coookie93/LaMulana2Randomizer/wiki for more information about the randomizer.
 
