@@ -1,178 +1,52 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    App del randomizer (WPF, .NET Framework 4.7.2), en formato SDK: compila con `dotnet build` sin
+    Visual Studio ni el Developer Pack (las reference assemblies vienen por NuGet).
+    Mismos archivos que el csproj original: el SDK incluye todos los .cs/.xaml/.resx de la carpeta.
+
+    La carpeta Monomod/ de la salida lleva el parche para el juego. Assembly-CSharp.mm.dll y
+    LaMulana2RandomizerShared.dll salen del build de ../Assembly-CSharp (con TrackerBridge); antes se
+    copiaban a mano. Compilar el mod exige el juego instalado (ver ../Directory.Build.props).
+  -->
   <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{40078A86-30B5-410D-9691-EC207662AE2D}</ProjectGuid>
+    <TargetFramework>net472</TargetFramework>
     <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
     <RootNamespace>LaMulana2Randomizer</RootNamespace>
     <AssemblyName>LaMulana2Randomizer</AssemblyName>
-    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
-    <FileAlignment>512</FileAlignment>
-    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
-    <WarningLevel>4</WarningLevel>
-    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
-    <Deterministic>true</Deterministic>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>full</DebugType>
-    <Optimize>false</Optimize>
-    <OutputPath>bin\Debug\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugType>pdbonly</DebugType>
-    <Optimize>true</Optimize>
-    <OutputPath>bin\Release\</OutputPath>
-    <DefineConstants>TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == '1.0|AnyCPU'">
-    <DebugSymbols>true</DebugSymbols>
-    <OutputPath>bin\1.0\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <DebugType>full</DebugType>
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <LangVersion>7.3</LangVersion>
-    <ErrorReport>prompt</ErrorReport>
-    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
-    <Prefer32Bit>true</Prefer32Bit>
-  </PropertyGroup>
-  <PropertyGroup>
     <ApplicationIcon>LaMulana2.ico</ApplicationIcon>
+    <LangVersion>7.3</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
   </PropertyGroup>
+
   <ItemGroup>
-    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
-      <HintPath>..\packages\Newtonsoft.Json.13.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
-    </Reference>
-    <Reference Include="System" />
-    <Reference Include="System.Data" />
-    <Reference Include="System.Drawing" />
-    <Reference Include="System.Xml" />
-    <Reference Include="Microsoft.CSharp" />
-    <Reference Include="System.Core" />
-    <Reference Include="System.Xml.Linq" />
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="System.Net.Http" />
-    <Reference Include="System.Xaml">
-      <RequiredTargetFramework>4.0</RequiredTargetFramework>
-    </Reference>
-    <Reference Include="WindowsBase" />
-    <Reference Include="PresentationCore" />
-    <Reference Include="PresentationFramework" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
   </ItemGroup>
-  <ItemGroup>
-    <ApplicationDefinition Include="App.xaml">
-      <Generator>MSBuild:Compile</Generator>
-      <SubType>Designer</SubType>
-    </ApplicationDefinition>
-    <Compile Include="Area.cs" />
-    <Compile Include="Exit.cs" />
-    <Compile Include="Extensions\StringExtensions.cs" />
-    <Compile Include="Item.cs" />
-    <Compile Include="Location.cs" />
-    <Compile Include="SpoilerLog.cs" />
-    <Compile Include="Utils\Logger.cs" />
-    <Compile Include="PlayerState.cs" />
-    <Compile Include="Randomiser.cs" />
-    <Compile Include="RandomiserException.cs" />
-    <Compile Include="RelayCommand.cs" />
-    <Compile Include="LogicParsing\Logic.cs" />
-    <Compile Include="LogicParsing\LogicTree.cs" />
-    <Compile Include="LogicParsing\ShuntingYard.cs" />
-    <Compile Include="LogicParsing\Tokeniser.cs" />
-    <Compile Include="Settings.cs" />
-    <Compile Include="UI\EnumBooleanConverter.cs" />
-    <Compile Include="UI\IntRangRules.cs" />
-    <Compile Include="UI\ProgressDialog.xaml.cs">
-      <DependentUpon>ProgressDialog.xaml</DependentUpon>
-    </Compile>
-    <Compile Include="BindableBase.cs" />
-    <Compile Include="Utils\FileUtils.cs" />
-    <Compile Include="ItemPool.cs" />
-    <Compile Include="Utils\Shuffle.cs" />
-    <Compile Include="ViewModels\MainViewModel.cs" />
-    <Compile Include="ViewModels\ProgressDialogViewModel.cs" />
-    <Page Include="UI\MainWindow.xaml">
-      <Generator>MSBuild:Compile</Generator>
-      <SubType>Designer</SubType>
-    </Page>
-    <Compile Include="App.xaml.cs">
-      <DependentUpon>App.xaml</DependentUpon>
-      <SubType>Code</SubType>
-    </Compile>
-    <Compile Include="UI\MainWindow.xaml.cs">
-      <DependentUpon>MainWindow.xaml</DependentUpon>
-      <SubType>Code</SubType>
-    </Compile>
-    <Page Include="UI\ProgressDialog.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-  </ItemGroup>
-  <ItemGroup>
-    <Compile Include="Properties\AssemblyInfo.cs">
-      <SubType>Code</SubType>
-    </Compile>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
-    <EmbeddedResource Include="Properties\Resources.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
-    </EmbeddedResource>
-    <None Include="Data\Items.json">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-    <None Include="Data\World.json">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-    <None Include="packages.config" />
-    <None Include="Seed\spoilers.json">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="App.config" />
-  </ItemGroup>
+
   <ItemGroup>
     <Resource Include="LaMulana2.ico" />
-    <Content Include="Monomod\Assembly-CSharp.mm.dll">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Monomod\Mono.Cecil.dll">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Monomod\Mono.Cecil.Mdb.dll">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Monomod\Mono.Cecil.Pdb.dll">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Monomod\Mono.Cecil.Rocks.dll">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Monomod\MonoMod.exe">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Monomod\MonoMod.Utils.dll">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </Content>
+    <None Update="Data\Items.json" CopyToOutputDirectory="Always" />
+    <None Update="Data\World.json" CopyToOutputDirectory="Always" />
+    <None Update="Seed\spoilers.json" CopyToOutputDirectory="Always" />
+    <None Update="Monomod\*" CopyToOutputDirectory="Always" />
   </ItemGroup>
+
   <ItemGroup>
-    <ProjectReference Include="..\LM2RandomiserShared\LaMulana2RandomizerShared.csproj">
-      <Project>{9f97eb8e-6dce-4f97-a1a6-5d0f354f581b}</Project>
-      <Name>LaMulana2RandomizerShared</Name>
-    </ProjectReference>
+    <ProjectReference Include="..\LM2RandomiserShared\LaMulana2RandomizerShared.csproj" />
+    <!-- solo para el orden de build: el mod no se referencia, se copia a Monomod/ -->
+    <ProjectReference Include="..\Assembly-CSharp\Assembly-CSharp.csproj" ReferenceOutputAssembly="false" Private="false" />
   </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+
+  <Target Name="CopyModPatch" AfterTargets="Build">
+    <ItemGroup>
+      <ModPatch Include="..\Assembly-CSharp\bin\$(Configuration)\Assembly-CSharp.mm.dll;..\Assembly-CSharp\bin\$(Configuration)\LaMulana2RandomizerShared.dll" />
+    </ItemGroup>
+    <Error Condition="!Exists('..\Assembly-CSharp\bin\$(Configuration)\Assembly-CSharp.mm.dll')" Text="No se encontro el mod compilado en ..\Assembly-CSharp\bin\$(Configuration)" />
+    <Copy SourceFiles="@(ModPatch)" DestinationFolder="$(OutDir)Monomod" SkipUnchangedFiles="true" />
+  </Target>
 </Project>
